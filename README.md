@@ -39,7 +39,7 @@ clean.save("files/headshot.jpg", "JPEG", quality=85, optimize=True, progressive=
 
 ## Conventions worth keeping
 
-- The abstract in the title block is the part a search committee reads first.
+- The About Me section in the title block is the part a search committee reads first.
   It gives the research areas and methods.
 - Nothing on the site, including `files/cv.pdf`, gives the title or a result of
   an unpublished paper, because those papers are under anonymous review. The
