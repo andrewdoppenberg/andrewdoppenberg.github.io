@@ -9,6 +9,7 @@ Academic website. One HTML file, no build step, no dependencies. Editing
 | --- | --- |
 | `index.html` | The whole site: markup, styles, and structured data. |
 | `files/cv.pdf` | Copied from `02_Curriculum_Vitae/cv.pdf` after each rebuild. |
+| `files/addendum.pdf` | Copied from `01_School/03_UTSG/03_Dissertation/addendum.pdf`. |
 | `files/headshot.jpg` | 512&nbsp;px square, metadata stripped, quality 85. |
 | `favicon.ico` | 16/32/48&nbsp;px. `apple-touch-icon.png` is 180&nbsp;px. |
 | `robots.txt`, `sitemap.xml` | Update `lastmod` when the page changes. |
@@ -17,7 +18,7 @@ Names are case-sensitive on GitHub Pages, so they must match the markup exactly.
 
 ## What is published here
 
-The CV is the only document on the site. The research statement, writing
+The CV and the dissertation addendum are the only documents on the site. The research statement, writing
 sample, teaching dossier, and dissertation abstract are sent on request.
 Do not add them to `files/` — anything committed here stays retrievable from
 the repository history even after it is deleted from the working tree.
